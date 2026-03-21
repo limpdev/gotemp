@@ -17,7 +17,7 @@ func main() {
 }
 
 var rootCmd = &cobra.Command{
-	Use:     "gotemp",
+	Use:     "gimp",
 	Short:   "Template file management CLI",
 	Long:    `A CLI tool for serving and managing your template files across projects.`,
 	Version: version,

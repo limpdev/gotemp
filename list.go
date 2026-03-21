@@ -28,7 +28,7 @@ func runList(cmd *cobra.Command, args []string) error {
 	}
 
 	if len(templates) == 0 {
-		fmt.Println("No templates found. Use 'gotemp add' to add templates.")
+		fmt.Println("No templates found. Use 'gimp add' to add templates.")
 		return nil
 	}
 

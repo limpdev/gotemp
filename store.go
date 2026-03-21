@@ -8,7 +8,7 @@ import (
 )
 
 const (
-	templateDirName = ".gotemp"
+	templateDirName = ".gimp"
 	configFileName  = "config.json"
 )
 

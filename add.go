@@ -51,7 +51,7 @@ func runAdd(cmd *cobra.Command, args []string) error {
 
 	// Check if template already exists
 	if store.TemplateExists(finalTemplateName) {
-		return fmt.Errorf("template '%s' already exists. Use 'gotemp remove' first or choose a different name", finalTemplateName)
+		return fmt.Errorf("template '%s' already exists. Use 'gimp remove' first or choose a different name", finalTemplateName)
 	}
 
 	// Add template
@@ -60,7 +60,7 @@ func runAdd(cmd *cobra.Command, args []string) error {
 	}
 
 	fmt.Printf("✓ Template '%s' added successfully\n", finalTemplateName)
-	fmt.Printf("  Use 'gotemp serve %s' to use this template\n", finalTemplateName)
+	fmt.Printf("  Use 'gimp serve %s' to use this template\n", finalTemplateName)
 
 	return nil
 }

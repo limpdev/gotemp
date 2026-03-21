@@ -1,4 +1,4 @@
-module gotemp
+module gimp
 
 go 1.25.1
 

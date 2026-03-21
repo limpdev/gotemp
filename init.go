@@ -25,9 +25,9 @@ func runInit(cmd *cobra.Command, args []string) error {
 
 	fmt.Printf("✓ Template store initialized at: %s\n", store.basePath)
 	fmt.Println("\nNext steps:")
-	fmt.Println("  1. Add templates: gotemp add <file-path>")
-	fmt.Println("  2. List templates: gotemp list")
-	fmt.Println("  3. Use templates: gotemp serve <template-name>")
+	fmt.Println("  1. Add templates: gimp add <file-path>")
+	fmt.Println("  2. List templates: gimp list")
+	fmt.Println("  3. Use templates: gimp serve <template-name>")
 
 	return nil
 }
